@@ -1,0 +1,25 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# Backend (Gradle / Kotlin / JVM)
+backend/.gradle/
+backend/build/
+backend/*.jar
+backend/*.war
+
+# Docker / DB local
+postgres_data/
+
+# IDEs y Sistema Operativo
+.idea/
+.vscode/
+*.iml
+.DS_Store
